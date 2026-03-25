@@ -1,0 +1,5 @@
+{"$$indexCreated":{"fieldName":"id","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"id","unique":true}}
+{"id":"dm:b712611a-1a27-44cf-816c-8683f9391935:f0aebcad-3398-4278-8e47-6dda742338c7","type":"direct","participantIds":["f0aebcad-3398-4278-8e47-6dda742338c7","b712611a-1a27-44cf-816c-8683f9391935"],"createdAt":1774339544215,"updatedAt":1774339544215,"_id":"FEBEvHQyoN3vJQdN"}
+{"id":"dm:cd972b18-13b9-45e9-8bd5-74b867e2a9c4:d27926b7-bb0c-4686-a701-d6f9ac4ec441","type":"direct","participantIds":["cd972b18-13b9-45e9-8bd5-74b867e2a9c4","d27926b7-bb0c-4686-a701-d6f9ac4ec441"],"createdAt":1774339659791,"updatedAt":1774339659791,"_id":"BVLd2GXrVJv4eOmJ"}
+{"id":"dm:cd972b18-13b9-45e9-8bd5-74b867e2a9c4:d27926b7-bb0c-4686-a701-d6f9ac4ec441","type":"direct","participantIds":["cd972b18-13b9-45e9-8bd5-74b867e2a9c4","d27926b7-bb0c-4686-a701-d6f9ac4ec441"],"createdAt":1774339659791,"updatedAt":1774339659815,"_id":"BVLd2GXrVJv4eOmJ"}
